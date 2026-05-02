@@ -1,0 +1,21 @@
+A 1 "La_verite_sur_la_penurie_de_sucre" MediasTunis 15 10 03 2026 08 30
+A 2 "Alerte_urgent_crise_energetique" InfoDirect 20 11 03 2026 10 00
+A 3 "Analyse_economique_du_marche" Economiste 95 12 03 2026 09 15
+A 4 "Complot_sur_les_prix_des_denrees" BlogCitoyen 10 13 03 2026 14 00
+A 5 "Ce_qu_on_vous_cache_sur_les_prix" VeriteWeb 5 14 03 2026 11 00
+A 6 "Mise_au_point_officielle" GovTunisie 85 15 03 2026 16 00
+A 7 "Exclusif_le_dossier_secret" BuzzTunisie 25 16 03 2026 10 45
+A 8 "Etude_scientifique_recente" ScienceTunisie 90 17 03 2026 09 00
+A 9 "Sante_publique_et_fake_news" MedecineTN 80 18 03 2026 12 00
+A 10 "Censure_sur_les_reseaux" LibreOpinion 30 19 03 2026 15 20
+
+C 2 1
+C 3 2
+C 4 1
+C 5 4
+C 4 5
+C 6 3
+C 7 5
+C 8 6
+C 9 8
+C 10 7

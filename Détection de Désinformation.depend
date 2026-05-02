@@ -1,0 +1,93 @@
+# depslib dependency file v1.0
+1776540292 source:c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\eltarticle.c
+	"ELTARTICLE.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+
+1776012686 c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\eltarticle.h
+
+1776346514 source:c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\liste.c
+	"LISTE.h"
+	<stdlib.h>
+	<stdio.h>
+
+1776346508 c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\liste.h
+	"ELTARTICLE.h"
+
+1776012686 source:c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\fakesdb.c
+	"fakesdb.h"
+	"GRAPHE.h"
+	<string.h>
+	<ctype.h>
+	<stdlib.h>
+	<stdio.h>
+
+1776013059 c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\fakesdb.h
+	"GRAPHE.h"
+
+1776628894 c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\graphe.h
+	"LISTE.h"
+
+1776633832 source:c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\graphe.c
+	"GRAPHE.h"
+	"FAKESDB.h"
+	<string.h>
+	<stdlib.h>
+	<stdio.h>
+
+1776636969 source:c:\users\bejia\onedrive\documents\version simplement chainee\détection de désinformation\main.c
+	"GRAPHE.h"
+	"fakesdb.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	<windows.h>
+
+1776540292 source:c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\eltarticle.c
+	"ELTARTICLE.h"
+	<stdlib.h>
+	<string.h>
+	<stdio.h>
+
+1776012686 c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\eltarticle.h
+
+1776012686 source:c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\fakesdb.c
+	"fakesdb.h"
+	"GRAPHE.h"
+	<string.h>
+	<ctype.h>
+	<stdlib.h>
+	<stdio.h>
+
+1776013059 c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\fakesdb.h
+	"GRAPHE.h"
+
+1776628894 c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\graphe.h
+	"LISTE.h"
+
+1776346508 c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\liste.h
+	"ELTARTICLE.h"
+
+1777021780 source:c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\main.c
+	"GRAPHE.h"
+	"fakesdb.h"
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	<ctype.h>
+	<windows.h>
+
+1776967673 source:c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\liste.c
+	"LISTE.h"
+	<stdlib.h>
+	<stdio.h>
+
+1777019920 source:c:\users\bejia\onedrive\desktop\projet asd2 beji - amamou\détection de désinformation\graphe.c
+	"GRAPHE.h"
+	"fakesdb.h"
+	<string.h>
+	<stdlib.h>
+	<stdio.h>
+
